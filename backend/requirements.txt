@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+redis
+celery
+openai
+anthropic
+pydantic
+python-dotenv
+alembic
+pytest
